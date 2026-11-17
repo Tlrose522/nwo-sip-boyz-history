@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-11-10T19:53:23.803Z",
+  "exported_at": "2026-11-17T21:08:41.567Z",
   "tabs": {
     "Owner Map": {
       "file": "owner-map.csv",
@@ -19,7 +19,7 @@
     },
     "Lineups": {
       "file": "lineups.csv",
-      "rows": 31635
+      "rows": 31853
     },
     "Standings": {
       "file": "standings.csv",
@@ -27,11 +27,11 @@
     },
     "Team Weeks": {
       "file": "team-weeks.csv",
-      "rows": 1970
+      "rows": 1984
     },
     "Player Seasons": {
       "file": "player-seasons.csv",
-      "rows": 4771
+      "rows": 4791
     },
     "Team Seasons": {
       "file": "team-seasons.csv",
@@ -39,7 +39,7 @@
     },
     "Trade Ledger": {
       "file": "trade-ledger.csv",
-      "rows": 154
+      "rows": 182
     },
     "Careers": {
       "file": "careers.csv",
@@ -47,7 +47,7 @@
     },
     "NFL Seasons": {
       "file": "nfl-seasons.csv",
-      "rows": 5725
+      "rows": 5740
     },
     "Draft Grades": {
       "file": "draft-grades.csv",
@@ -55,7 +55,7 @@
     },
     "Matchups": {
       "file": "matchups.csv",
-      "rows": 1970
+      "rows": 1984
     },
     "Drafts": {
       "file": "drafts.csv",
@@ -63,7 +63,7 @@
     },
     "Transactions": {
       "file": "transactions.csv",
-      "rows": 5622
+      "rows": 7039
     },
     "Lore": {
       "file": "lore.csv",
