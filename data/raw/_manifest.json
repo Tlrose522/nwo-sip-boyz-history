@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-11-17T21:08:41.567Z",
+  "exported_at": "2026-11-24T22:38:34.249Z",
   "tabs": {
     "Owner Map": {
       "file": "owner-map.csv",
@@ -19,7 +19,7 @@
     },
     "Lineups": {
       "file": "lineups.csv",
-      "rows": 31853
+      "rows": 32075
     },
     "Standings": {
       "file": "standings.csv",
@@ -47,7 +47,7 @@
     },
     "NFL Seasons": {
       "file": "nfl-seasons.csv",
-      "rows": 5740
+      "rows": 5747
     },
     "Draft Grades": {
       "file": "draft-grades.csv",
@@ -55,7 +55,7 @@
     },
     "Matchups": {
       "file": "matchups.csv",
-      "rows": 1984
+      "rows": 1998
     },
     "Drafts": {
       "file": "drafts.csv",
@@ -63,7 +63,7 @@
     },
     "Transactions": {
       "file": "transactions.csv",
-      "rows": 7039
+      "rows": 7070
     },
     "Lore": {
       "file": "lore.csv",
